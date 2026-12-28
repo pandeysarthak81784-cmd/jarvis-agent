@@ -1,0 +1,12 @@
+psutil
+edge-tts
+scipy
+numpy
+SpeechRecognition
+PyAudio
+pyttsx3
+pyinstaller
+Pillow
+imageio-ffmpeg
+comtypes
+pywin32
